@@ -1,0 +1,8 @@
+transformers>=4.40,<5.0
+tf-keras
+tensorflow
+scikit-learn
+numpy
+pandas
+matplotlib
+seaborn
