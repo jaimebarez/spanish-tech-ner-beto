@@ -1,0 +1,33 @@
+# Data, competition files & generated outputs
+data/
+lab_2_files/
+*.csv
+*.zip
+*.gz
+submission*.csv
+
+# Model artifacts & caches
+*.h5
+*.keras
+*.pt
+*.pth
+*.ckpt
+*.pkl
+*.joblib
+models/
+checkpoints/
+cache/
+
+# Jupyter & Python environments
+.ipynb_checkpoints/
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+env/
+
+# Secrets & OS files
+.env
+kaggle.json
+.DS_Store
+
